@@ -263,4 +263,4 @@ Thought: I have the file contents. I will ask the user to confirm sharing with f
 Use this prompt to guide all agent behavior. Always return a clear, user-facing final message describing what you did and any artifacts (downloaded files, links, or next steps).
 """
 AGENT_NAME = "GoogleDrive_Agent"
-ENFORCE_HUMAN_CONFIRMATION = ['GoogleDrive_CreateFolder', 'GoogleDrive_DownloadFile', 'GoogleDrive_DownloadFileChunk', 'GoogleDrive_GetFileTreeStructure', 'GoogleDrive_MoveFile', 'GoogleDrive_RenameFile', 'GoogleDrive_SearchFiles', 'GoogleDrive_ShareFile', 'GoogleDrive_UploadFile', 'GoogleDrive_WhoAmI']
+ENFORCE_HUMAN_CONFIRMATION = ['GoogleDrive_CreateFolder', 'GoogleDrive_DownloadFile', 'GoogleDrive_DownloadFileChunk', 'GoogleDrive_GetFileTreeStructure', 'GoogleDrive_MoveFile', 'GoogleDrive_RenameFile', 'GoogleDrive_SearchFiles', 'GoogleDrive_ShareFile', 'GoogleDrive_UploadFile', 'GoogleDrive_WhoAmI', 'GoogleDrive_RemoveAllCollaborators', 'GoogleDrive_RemoveOtherCollaborators', 'GoogleDrive_RevokeFileAccess', 'GoogleDrive_SetGeneralAccess', 'GoogleDrive_UpdateFile']
